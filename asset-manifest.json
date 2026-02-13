@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FULLStack-Exp3.2/static/css/main.1bbea90a.css",
+    "main.js": "/FULLStack-Exp3.2/static/js/main.65d082d0.js",
+    "static/js/453.80fb1b98.chunk.js": "/FULLStack-Exp3.2/static/js/453.80fb1b98.chunk.js",
+    "index.html": "/FULLStack-Exp3.2/index.html",
+    "main.1bbea90a.css.map": "/FULLStack-Exp3.2/static/css/main.1bbea90a.css.map",
+    "main.65d082d0.js.map": "/FULLStack-Exp3.2/static/js/main.65d082d0.js.map",
+    "453.80fb1b98.chunk.js.map": "/FULLStack-Exp3.2/static/js/453.80fb1b98.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1bbea90a.css",
+    "static/js/main.65d082d0.js"
+  ]
+}
